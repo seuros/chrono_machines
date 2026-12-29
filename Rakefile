@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 require 'bundler/gem_tasks'
-require 'rake/testtask'
 require 'rb_sys/extensiontask'
+require 'shellwords'
 
 SUPPORTED_NATIVE_PLATFORMS = %w[
   arm64-darwin
@@ -28,11 +28,14 @@ if ENV.key?('RUBY_TARGET')
   Rake::Task[host_binary].clear_prerequisites if Rake::Task.task_defined?(host_binary)
 end
 
-Rake::TestTask.new(:ruby_test) do |t|
-  t.libs << 'lib'
-  t.pattern = 'test/**/*_test.rb'
+desc 'Run the Ruby tests with padded_cell'
+task :ruby_test do
+  files = ENV.fetch('TEST', '').split(',')
+  sh 'padded_cell', *files, *Shellwords.split(ENV.fetch('TESTOPTS', ''))
 end
+
 task test: %i[compile ruby_test]
+
 task :rbs do
   sh 'rbs', '-I', 'sig', 'validate'
 end
