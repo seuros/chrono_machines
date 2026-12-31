@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ['lib']
   spec.extensions = ['ext/chrono_machines_native/extconf.rb']
 
-  spec.add_dependency 'deadline_machines', '>= 0.2.0'
+  spec.add_dependency 'deadline_machines', '>= 0.2.3'
 
   # Set by gems:native: one binary per staged Ruby ABI, nothing to compile.
   if (platform = ENV.fetch('NATIVE_GEM_PLATFORM', nil))
