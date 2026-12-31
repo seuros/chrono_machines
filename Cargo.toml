@@ -10,8 +10,8 @@ license = "MIT"
 
 [workspace.dependencies]
 chrono-machines = { path = "ext/chrono_machines_native/core" }
-matryona-machines = { version = ">=0.7", default-features = false }
-magnus = { version = "0.9.3", default-features = false }
+matryona-machines = { version = ">=0.8", default-features = false }
+magnus = { version = "0.10", default-features = false, features = ["r_struct", "typed_data"] }
 rb-sys = { version = "0.9.130", default-features = false, features = ["stable-api-compiled-fallback"] }
 
 [workspace.lints.rust]
