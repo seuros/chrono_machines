@@ -1,5 +1,12 @@
 ## [Unreleased]
 
+## [0.13.4](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.3...chrono_machines/v0.13.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* report why a shipped native binary failed to load ([f651c54](https://github.com/seuros/chrono_machines/commit/f651c54de33d150519d5550b9bd9d994b11a2377))
+
 ## [0.13.3](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.2...chrono_machines/v0.13.3) (2026-12-31)
 
 
