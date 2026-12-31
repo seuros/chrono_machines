@@ -1,5 +1,13 @@
 ## [Unreleased]
 
+## [0.13.3](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.2...chrono_machines/v0.13.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the deadline_machines floor to 0.2.3 ([50c5f85](https://github.com/seuros/chrono_machines/commit/50c5f857661343f430e5c5c1faf84ec482de9031))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([2c6daa9](https://github.com/seuros/chrono_machines/commit/2c6daa94ebeefebd55dc46bb73f461da4473f249))
+
 ## [0.13.2](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.1...chrono_machines/v0.13.2) (2026-12-31)
 
 
