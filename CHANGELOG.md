@@ -1,5 +1,12 @@
 ## [Unreleased]
 
+## [0.13.2](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.1...chrono_machines/v0.13.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* ship Ruby 4.1 binaries in the platform gems ([07e55a9](https://github.com/seuros/chrono_machines/commit/07e55a98464525739c8f955cad288dde76eb6bef))
+
 ## [0.13.1](https://github.com/seuros/chrono_machines/compare/chrono_machines/v0.13.0...chrono_machines/v0.13.1) (2026-11-17)
 
 
