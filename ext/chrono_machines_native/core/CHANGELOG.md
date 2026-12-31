@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1](https://github.com/seuros/chrono_machines/compare/chrono-machines-v0.13.0...chrono-machines-v0.13.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([2c6daa9](https://github.com/seuros/chrono_machines/commit/2c6daa94ebeefebd55dc46bb73f461da4473f249))
+
 ## [0.13.0](https://github.com/seuros/chrono_machines/compare/chrono-machines-v0.12.0...chrono-machines-v0.13.0) (2026-11-17)
 
 
