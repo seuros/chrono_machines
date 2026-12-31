@@ -43,7 +43,12 @@ end
 
 # Native is required: no algorithm fallback. It validates the Data values
 # above and adds their arithmetic, so they must exist first.
-require 'chrono_machines_native/chrono_machines_native'
+# Platform gems ship a binary per Ruby ABI; a source build leaves just one.
+begin
+  require "chrono_machines_native/#{RUBY_VERSION[/\A\d+\.\d+/]}/chrono_machines_native"
+rescue LoadError
+  require 'chrono_machines_native/chrono_machines_native'
+end
 
 module ChronoMachines
   private_class_method :__exponential, :__constant, :__fibonacci
